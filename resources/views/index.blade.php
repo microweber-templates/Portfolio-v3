@@ -10,9 +10,11 @@
         color: #1a1a1a;
     }
     body.Portfolio main {
-        padding: 0;
+        padding: 0 24px;
         margin: 0;
+        box-sizing: border-box;
     }
+    body.Portfolio .pf { margin-left: -24px; margin-right: -24px; }
     .pf {
         background: #dfe0e2;
         color: #1a1a1a;
