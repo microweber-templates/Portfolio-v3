@@ -17,7 +17,7 @@
         "base"
     ],
     "extra": {
-        "preview_url": "https://portfolio.sites.microweber.page",
+        "preview_url": "https://portfolio.sites.microweber.page/",
         "target-dir": "Portfolio"
     },
     "license": "MIT"
